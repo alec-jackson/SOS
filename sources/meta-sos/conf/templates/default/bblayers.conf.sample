@@ -7,10 +7,11 @@ BBFILES ?= ""
 
 BBLAYERS ?= " \
   ##OEROOT##/../meta-raspberrypi \
-  ##OEROOT##/../meta-imx/meta-imx-bsp \
   ##OEROOT##/../meta-freescale \
   ##OEROOT##/../meta-sos \
   ##OEROOT##/../meta-openembedded/meta-oe \
+  ##OEROOT##/../meta-openembedded/meta-python \
+  ##OEROOT##/../meta-openembedded/meta-multimedia \
   ##OEROOT##/../openembedded-core/meta \
   ##OEROOT##/../meta-yocto/meta-poky \
   "
